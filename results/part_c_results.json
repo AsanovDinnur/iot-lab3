@@ -1,0 +1,384 @@
+{
+  "days": [
+    "2017-03-06",
+    "2017-03-07",
+    "2017-03-08",
+    "2017-03-09",
+    "2017-03-10",
+    "2017-03-11",
+    "2017-03-12",
+    "2017-02-23",
+    "2017-06-22"
+  ],
+  "week": [
+    "2017-03-06",
+    "2017-03-07",
+    "2017-03-08",
+    "2017-03-09",
+    "2017-03-10",
+    "2017-03-11",
+    "2017-03-12"
+  ],
+  "spikes": [
+    "2017-02-23",
+    "2017-06-22"
+  ],
+  "webster_single": {
+    "J1": [
+      51,
+      34
+    ],
+    "J2": [
+      45,
+      30
+    ],
+    "J3": [
+      37,
+      24
+    ],
+    "J4": [
+      67,
+      45
+    ]
+  },
+  "webster_network": [
+    67,
+    45
+  ],
+  "single_week": [
+    {
+      "junction": "J1",
+      "controller": "FNN-GA (tuned)",
+      "avg_queue": 12.6,
+      "avg_wait": 11.8,
+      "p95_wait": 27.0
+    },
+    {
+      "junction": "J1",
+      "controller": "Fixed 30/30",
+      "avg_queue": 53.1,
+      "avg_wait": 46.8,
+      "p95_wait": 281.9
+    },
+    {
+      "junction": "J1",
+      "controller": "Fixed Webster",
+      "avg_queue": 20.4,
+      "avg_wait": 19.4,
+      "p95_wait": 51.6
+    },
+    {
+      "junction": "J1",
+      "controller": "Fuzzy (hand rules)",
+      "avg_queue": 16.7,
+      "avg_wait": 15.6,
+      "p95_wait": 46.4
+    },
+    {
+      "junction": "J2",
+      "controller": "FNN-GA (tuned)",
+      "avg_queue": 11.1,
+      "avg_wait": 10.8,
+      "p95_wait": 24.3
+    },
+    {
+      "junction": "J2",
+      "controller": "Fixed 30/30",
+      "avg_queue": 24.3,
+      "avg_wait": 22.9,
+      "p95_wait": 95.3
+    },
+    {
+      "junction": "J2",
+      "controller": "Fixed Webster",
+      "avg_queue": 17.5,
+      "avg_wait": 17.2,
+      "p95_wait": 46.0
+    },
+    {
+      "junction": "J2",
+      "controller": "Fuzzy (hand rules)",
+      "avg_queue": 13.3,
+      "avg_wait": 13.0,
+      "p95_wait": 29.1
+    },
+    {
+      "junction": "J3",
+      "controller": "FNN-GA (tuned)",
+      "avg_queue": 7.1,
+      "avg_wait": 9.5,
+      "p95_wait": 22.6
+    },
+    {
+      "junction": "J3",
+      "controller": "Fixed 30/30",
+      "avg_queue": 11.7,
+      "avg_wait": 15.7,
+      "p95_wait": 37.0
+    },
+    {
+      "junction": "J3",
+      "controller": "Fixed Webster",
+      "avg_queue": 10.2,
+      "avg_wait": 13.7,
+      "p95_wait": 38.9
+    },
+    {
+      "junction": "J3",
+      "controller": "Fuzzy (hand rules)",
+      "avg_queue": 8.6,
+      "avg_wait": 11.6,
+      "p95_wait": 28.0
+    },
+    {
+      "junction": "J4",
+      "controller": "FNN-GA (tuned)",
+      "avg_queue": 11.7,
+      "avg_wait": 12.3,
+      "p95_wait": 31.7
+    },
+    {
+      "junction": "J4",
+      "controller": "Fixed 30/30",
+      "avg_queue": 59.5,
+      "avg_wait": 58.4,
+      "p95_wait": 329.7
+    },
+    {
+      "junction": "J4",
+      "controller": "Fixed Webster",
+      "avg_queue": 22.1,
+      "avg_wait": 23.5,
+      "p95_wait": 65.1
+    },
+    {
+      "junction": "J4",
+      "controller": "Fuzzy (hand rules)",
+      "avg_queue": 19.0,
+      "avg_wait": 19.4,
+      "p95_wait": 78.4
+    }
+  ],
+  "single_spike_J3": [
+    {
+      "day": "2017-02-23",
+      "controller": "Fixed 30/30",
+      "avg_queue": 10656.6,
+      "avg_wait": 5446.3,
+      "p95_wait": 15192.0
+    },
+    {
+      "day": "2017-02-23",
+      "controller": "Fixed Webster",
+      "avg_queue": 10024.2,
+      "avg_wait": 5123.1,
+      "p95_wait": 13335.2
+    },
+    {
+      "day": "2017-02-23",
+      "controller": "Fuzzy (hand rules)",
+      "avg_queue": 12843.2,
+      "avg_wait": 6563.8,
+      "p95_wait": 17293.4
+    },
+    {
+      "day": "2017-02-23",
+      "controller": "FNN-GA (tuned)",
+      "avg_queue": 9907.2,
+      "avg_wait": 5063.3,
+      "p95_wait": 14446.0
+    },
+    {
+      "day": "2017-06-22",
+      "controller": "Fixed 30/30",
+      "avg_queue": 10529.9,
+      "avg_wait": 6600.1,
+      "p95_wait": 18240.0
+    },
+    {
+      "day": "2017-06-22",
+      "controller": "Fixed Webster",
+      "avg_queue": 9972.6,
+      "avg_wait": 6250.9,
+      "p95_wait": 17412.0
+    },
+    {
+      "day": "2017-06-22",
+      "controller": "Fuzzy (hand rules)",
+      "avg_queue": 11983.8,
+      "avg_wait": 7511.5,
+      "p95_wait": 20121.0
+    },
+    {
+      "day": "2017-06-22",
+      "controller": "FNN-GA (tuned)",
+      "avg_queue": 9846.7,
+      "avg_wait": 6171.9,
+      "p95_wait": 17262.9
+    }
+  ],
+  "network_week": [
+    {
+      "controller": "Fixed Webster",
+      "avg_trip_delay": 845.468,
+      "p95_trip_delay": 3688.143,
+      "avg_queue_per_node": 296.253,
+      "worst_node_wait": 20.076,
+      "wasted_green": 0.036,
+      "gridlock_days": 1
+    },
+    {
+      "controller": "Naive FNN-GA",
+      "avg_trip_delay": 31.738,
+      "p95_trip_delay": 63.857,
+      "avg_queue_per_node": 10.041,
+      "worst_node_wait": 11.498,
+      "wasted_green": 0.0,
+      "gridlock_days": 0
+    },
+    {
+      "controller": "Coordinated (hand gate)",
+      "avg_trip_delay": 31.709,
+      "p95_trip_delay": 64.0,
+      "avg_queue_per_node": 10.031,
+      "worst_node_wait": 11.503,
+      "wasted_green": 0.0,
+      "gridlock_days": 0
+    },
+    {
+      "controller": "Coordinated (GA gate)",
+      "avg_trip_delay": 31.59,
+      "p95_trip_delay": 63.857,
+      "avg_queue_per_node": 10.002,
+      "worst_node_wait": 11.51,
+      "wasted_green": 0.0,
+      "gridlock_days": 0
+    }
+  ],
+  "network_spikes": [
+    {
+      "day": "2017-02-23",
+      "controller": "Fixed Webster",
+      "avg_trip_delay": 12007.567,
+      "p95_trip_delay": 36257.0,
+      "blocked_green_frac": 0.309,
+      "gridlock": true
+    },
+    {
+      "day": "2017-06-22",
+      "controller": "Fixed Webster",
+      "avg_trip_delay": 17831.128,
+      "p95_trip_delay": 43049.0,
+      "blocked_green_frac": 0.373,
+      "gridlock": true
+    },
+    {
+      "day": "2017-02-23",
+      "controller": "Naive FNN-GA",
+      "avg_trip_delay": 9541.672,
+      "p95_trip_delay": 31638.0,
+      "blocked_green_frac": 0.305,
+      "gridlock": true
+    },
+    {
+      "day": "2017-06-22",
+      "controller": "Naive FNN-GA",
+      "avg_trip_delay": 16921.931,
+      "p95_trip_delay": 41600.0,
+      "blocked_green_frac": 0.406,
+      "gridlock": true
+    },
+    {
+      "day": "2017-02-23",
+      "controller": "Coordinated (hand gate)",
+      "avg_trip_delay": 10487.507,
+      "p95_trip_delay": 33494.0,
+      "blocked_green_frac": 0.326,
+      "gridlock": true
+    },
+    {
+      "day": "2017-06-22",
+      "controller": "Coordinated (hand gate)",
+      "avg_trip_delay": 13668.638,
+      "p95_trip_delay": 36065.0,
+      "blocked_green_frac": 0.371,
+      "gridlock": true
+    },
+    {
+      "day": "2017-02-23",
+      "controller": "Coordinated (GA gate)",
+      "avg_trip_delay": 2404.456,
+      "p95_trip_delay": 11430.0,
+      "blocked_green_frac": 0.1,
+      "gridlock": true
+    },
+    {
+      "day": "2017-06-22",
+      "controller": "Coordinated (GA gate)",
+      "avg_trip_delay": 15276.233,
+      "p95_trip_delay": 38695.0,
+      "blocked_green_frac": 0.42,
+      "gridlock": true
+    }
+  ],
+  "input_ranges": {
+    "synthetic": {
+      "n": 3184,
+      "qg_ge90": 0.002826633165829146,
+      "qr_ge90": 0.00157035175879397,
+      "av_ge8": 0.36809045226130654,
+      "qg_p95": 52.0,
+      "qr_p95": 42.0,
+      "qr_max": 101,
+      "av_mean": 6.74748743718593,
+      "qg_mean": 10.629396984924623,
+      "qr_mean": 13.620288944723619
+    },
+    "real week": {
+      "n": 122360,
+      "qg_ge90": 0.00021248774109186008,
+      "qr_ge90": 0.00017162471395881006,
+      "av_ge8": 0.1515527950310559,
+      "qg_p95": 10.0,
+      "qr_p95": 15.0,
+      "qr_max": 191,
+      "av_mean": 4.58898332788493,
+      "qg_mean": 2.0538819875776397,
+      "qr_mean": 6.872556390977444
+    },
+    "J3 spike days": {
+      "n": 6640,
+      "qg_ge90": 0.32590361445783134,
+      "qr_ge90": 0.3253012048192771,
+      "av_ge8": 0.35707831325301204,
+      "qg_p95": 20114.299999999996,
+      "qr_p95": 20098.0,
+      "qr_max": 33611,
+      "av_mean": 7.3167168674698795,
+      "qg_mean": 3481.7996987951806,
+      "qr_mean": 3477.977560240964
+    }
+  },
+  "rules_new_in_real": [
+    {
+      "rule": "VL/VL/L",
+      "consequent": "Z",
+      "active_syn": 0.0,
+      "active_real": 0.0,
+      "active_spike": 0.002
+    },
+    {
+      "rule": "VL/VL/M",
+      "consequent": "Z",
+      "active_syn": 0.0,
+      "active_real": 0.0,
+      "active_spike": 0.016
+    }
+  ],
+  "scale_factors": {
+    "J1": 0.01730769230769231,
+    "J2": 0.04864864864864865,
+    "J3": 0.052941176470588235,
+    "J4": 0.13846153846153847
+  }
+}

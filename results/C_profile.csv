@@ -1,0 +1,5 @@
+junction,first,last,rows,interval,missing_values,missing_hours,unit,min,median,mean,p95,max
+J1,2015-11-01 00:00:00,2017-06-30 23:00:00,14592,0 days 01:00:00,0,0,vehicles per hour,5,40.0,45.1,89.0,156
+J2,2015-11-01 00:00:00,2017-06-30 23:00:00,14592,0 days 01:00:00,0,0,vehicles per hour,1,13.0,14.3,30.0,48
+J3,2015-11-01 00:00:00,2017-06-30 23:00:00,14592,0 days 01:00:00,0,0,vehicles per hour,1,11.0,13.7,30.0,180
+J4,2017-01-01 00:00:00,2017-06-30 23:00:00,4344,0 days 01:00:00,0,0,vehicles per hour,1,7.0,7.3,13.0,36

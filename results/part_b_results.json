@@ -1,0 +1,285 @@
+{
+  "table": [
+    {
+      "scale": 0.85,
+      "controller": "Fixed (Webster)",
+      "avg_queue_per_node": 19.273126543209877,
+      "avg_trip_delay": 48.932087326900294,
+      "p95_trip_delay": 98.7,
+      "worst_node_wait": 18.87919814764137,
+      "blocked_green_frac": 0.0,
+      "spill_seconds": 0.0,
+      "completed": 25294.7,
+      "in_network": 227.3,
+      "avg_trip_delay_sd": 1.0689455185452166,
+      "deadlocked_runs": 0,
+      "median_trip_delay": 48.74132614690097
+    },
+    {
+      "scale": 0.85,
+      "controller": "Naive FNN-GA",
+      "avg_queue_per_node": 14.694626543209875,
+      "avg_trip_delay": 37.3069294261055,
+      "p95_trip_delay": 75.2449999999997,
+      "worst_node_wait": 13.505406180391882,
+      "blocked_green_frac": 0.0,
+      "spill_seconds": 0.0,
+      "completed": 25333.6,
+      "in_network": 188.4,
+      "avg_trip_delay_sd": 0.8039712487922122,
+      "deadlocked_runs": 0,
+      "median_trip_delay": 37.01109058642621
+    },
+    {
+      "scale": 0.85,
+      "controller": "Coordinated (hand gate)",
+      "avg_queue_per_node": 14.775050925925925,
+      "avg_trip_delay": 37.51161284227212,
+      "p95_trip_delay": 75.4,
+      "worst_node_wait": 13.432755672547191,
+      "blocked_green_frac": 0.0,
+      "spill_seconds": 0.0,
+      "completed": 25335.1,
+      "in_network": 186.9,
+      "avg_trip_delay_sd": 0.7432189985380436,
+      "deadlocked_runs": 0,
+      "median_trip_delay": 37.18796792133507
+    },
+    {
+      "scale": 0.85,
+      "controller": "Coordinated (GA gate)",
+      "avg_queue_per_node": 14.661449074074074,
+      "avg_trip_delay": 37.221943201538444,
+      "p95_trip_delay": 73.8,
+      "worst_node_wait": 13.32057897758529,
+      "blocked_green_frac": 0.0,
+      "spill_seconds": 0.0,
+      "completed": 25332.4,
+      "in_network": 189.6,
+      "avg_trip_delay_sd": 0.9125915929020553,
+      "deadlocked_runs": 0,
+      "median_trip_delay": 37.09537457113129
+    },
+    {
+      "scale": 1.0,
+      "controller": "Fixed (Webster)",
+      "avg_queue_per_node": 53.86431481481482,
+      "avg_trip_delay": 116.07390861174221,
+      "p95_trip_delay": 403.4,
+      "worst_node_wait": 42.12961333369342,
+      "blocked_green_frac": 0.019148304169367032,
+      "spill_seconds": 1898.5,
+      "completed": 29007.6,
+      "in_network": 1031.4,
+      "avg_trip_delay_sd": 79.21861985783653,
+      "deadlocked_runs": 1,
+      "median_trip_delay": 90.43822475318838
+    },
+    {
+      "scale": 1.0,
+      "controller": "Naive FNN-GA",
+      "avg_queue_per_node": 28.96711265432099,
+      "avg_trip_delay": 62.48068029406702,
+      "p95_trip_delay": 163.1,
+      "worst_node_wait": 26.866592791170774,
+      "blocked_green_frac": 0.0017857865830192584,
+      "spill_seconds": 203.3,
+      "completed": 29805.4,
+      "in_network": 233.6,
+      "avg_trip_delay_sd": 3.3351828148281717,
+      "deadlocked_runs": 0,
+      "median_trip_delay": 62.721586083729804
+    },
+    {
+      "scale": 1.0,
+      "controller": "Coordinated (hand gate)",
+      "avg_queue_per_node": 28.69514660493827,
+      "avg_trip_delay": 61.89160225934844,
+      "p95_trip_delay": 159.9,
+      "worst_node_wait": 25.514649986088763,
+      "blocked_green_frac": 0.001064591545599109,
+      "spill_seconds": 127.9,
+      "completed": 29806.7,
+      "in_network": 232.3,
+      "avg_trip_delay_sd": 3.261695356583245,
+      "deadlocked_runs": 0,
+      "median_trip_delay": 60.85306171253241
+    },
+    {
+      "scale": 1.0,
+      "controller": "Coordinated (GA gate)",
+      "avg_queue_per_node": 28.745807098765432,
+      "avg_trip_delay": 62.00474479252138,
+      "p95_trip_delay": 160.2,
+      "worst_node_wait": 26.303917969147665,
+      "blocked_green_frac": 0.002827556894649825,
+      "spill_seconds": 362.2,
+      "completed": 29805.4,
+      "in_network": 233.6,
+      "avg_trip_delay_sd": 2.5000132246088165,
+      "deadlocked_runs": 0,
+      "median_trip_delay": 61.277611156234784
+    },
+    {
+      "scale": 1.1,
+      "controller": "Fixed (Webster)",
+      "avg_queue_per_node": 179.71597530864196,
+      "avg_trip_delay": 352.39015966801037,
+      "p95_trip_delay": 1269.6,
+      "worst_node_wait": 82.87712420980476,
+      "blocked_green_frac": 0.11709602505940805,
+      "spill_seconds": 11257.8,
+      "completed": 27437.7,
+      "in_network": 5629.4,
+      "avg_trip_delay_sd": 219.35671393040633,
+      "deadlocked_runs": 6,
+      "median_trip_delay": 248.63246372784482
+    },
+    {
+      "scale": 1.1,
+      "controller": "Naive FNN-GA",
+      "avg_queue_per_node": 255.77747067901237,
+      "avg_trip_delay": 501.30600288129756,
+      "p95_trip_delay": 1924.9149999999995,
+      "worst_node_wait": 56.62368219537859,
+      "blocked_green_frac": 0.23621187061084337,
+      "spill_seconds": 22760.1,
+      "completed": 23864.6,
+      "in_network": 9202.5,
+      "avg_trip_delay_sd": 281.4414376795719,
+      "deadlocked_runs": 8,
+      "median_trip_delay": 503.65932092357673
+    },
+    {
+      "scale": 1.1,
+      "controller": "Coordinated (hand gate)",
+      "avg_queue_per_node": 166.46589506172842,
+      "avg_trip_delay": 326.09572950986524,
+      "p95_trip_delay": 1177.7699999999998,
+      "worst_node_wait": 64.4518099031958,
+      "blocked_green_frac": 0.1632366785069179,
+      "spill_seconds": 15802.1,
+      "completed": 28298.6,
+      "in_network": 4768.5,
+      "avg_trip_delay_sd": 276.4180654063582,
+      "deadlocked_runs": 4,
+      "median_trip_delay": 150.51793055125154
+    },
+    {
+      "scale": 1.1,
+      "controller": "Coordinated (GA gate)",
+      "avg_queue_per_node": 120.38808179012344,
+      "avg_trip_delay": 235.60545467472934,
+      "p95_trip_delay": 913.1699999999997,
+      "worst_node_wait": 57.717480640050624,
+      "blocked_green_frac": 0.12759256042747774,
+      "spill_seconds": 12154.4,
+      "completed": 29338.0,
+      "in_network": 3729.1,
+      "avg_trip_delay_sd": 169.0403004239613,
+      "deadlocked_runs": 4,
+      "median_trip_delay": 127.56275117979698
+    },
+    {
+      "scale": 1.2,
+      "controller": "Fixed (Webster)",
+      "avg_queue_per_node": 331.80757253086415,
+      "avg_trip_delay": 596.9591101637246,
+      "p95_trip_delay": 2076.345,
+      "worst_node_wait": 113.08645081400721,
+      "blocked_green_frac": 0.19725372650680492,
+      "spill_seconds": 19157.3,
+      "completed": 24937.2,
+      "in_network": 11094.4,
+      "avg_trip_delay_sd": 198.47782421445177,
+      "deadlocked_runs": 10,
+      "median_trip_delay": 611.1374536504469
+    },
+    {
+      "scale": 1.2,
+      "controller": "Naive FNN-GA",
+      "avg_queue_per_node": 401.894063271605,
+      "avg_trip_delay": 722.9997239552723,
+      "p95_trip_delay": 2594.85,
+      "worst_node_wait": 76.73076454174937,
+      "blocked_green_frac": 0.3035006506660528,
+      "spill_seconds": 28396.3,
+      "completed": 22170.1,
+      "in_network": 13861.5,
+      "avg_trip_delay_sd": 230.46314093869694,
+      "deadlocked_runs": 10,
+      "median_trip_delay": 649.141938424867
+    },
+    {
+      "scale": 1.2,
+      "controller": "Coordinated (hand gate)",
+      "avg_queue_per_node": 278.6094074074074,
+      "avg_trip_delay": 501.3505587332241,
+      "p95_trip_delay": 1660.2849999999999,
+      "worst_node_wait": 110.24698617149961,
+      "blocked_green_frac": 0.24379930353705012,
+      "spill_seconds": 24213.3,
+      "completed": 27200.9,
+      "in_network": 8830.7,
+      "avg_trip_delay_sd": 277.81327143130846,
+      "deadlocked_runs": 9,
+      "median_trip_delay": 381.7796058230724
+    },
+    {
+      "scale": 1.2,
+      "controller": "Coordinated (GA gate)",
+      "avg_queue_per_node": 210.75855246913585,
+      "avg_trip_delay": 379.07198522699775,
+      "p95_trip_delay": 1163.35,
+      "worst_node_wait": 114.24946132505006,
+      "blocked_green_frac": 0.19695811440692831,
+      "spill_seconds": 20827.5,
+      "completed": 30387.7,
+      "in_network": 5643.9,
+      "avg_trip_delay_sd": 223.8675343822108,
+      "deadlocked_runs": 7,
+      "median_trip_delay": 268.3411106754031
+    }
+  ],
+  "gate_table": [
+    [
+      1.5027133203592657,
+      0.2783330554858581,
+      0.5303808715250343
+    ],
+    [
+      1.333144759169379,
+      1.1000482996817367,
+      0.5295659004756914
+    ],
+    [
+      1.5180360580685257,
+      1.351696456557015,
+      0.9636965795198237
+    ]
+  ],
+  "gate_terms": {
+    "B": [
+      0.0,
+      0.17838967471365527
+    ],
+    "T": [
+      0.43020090735026606,
+      0.21090631251820452
+    ],
+    "F": [
+      1.0,
+      0.4913950298484753
+    ]
+  },
+  "link": {
+    "length_m": 200.0,
+    "travel_s": 16,
+    "storage": 53,
+    "turn": [
+      0.8,
+      0.1,
+      0.1
+    ]
+  }
+}
